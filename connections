@@ -1,0 +1,8 @@
+public class connections {
+    int pushups = 10; // can be changed to as many pushups as I can do
+    public static void main(String[] args){
+        for( int i  = 1; i<=pushups ; i++ ){
+            System.out.println("Vahin does a pushup");
+        }
+    }
+}
